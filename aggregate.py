@@ -1,6 +1,6 @@
-#
-#
-#
+# 1. Yes, the trends are clear at a glance, though more specific titles stating the main takeaway would make them even faster to read.
+# 2. The South region drove $605,454.95 in revenue, Month 12 peaked at 26.5% above average, and orders are right-skewed with a $409.32 mean vs. $144.99 median.
+# 3. Checking column names and data types first (like parsing order_date to datetime) was the trickiest part and is what I'll double-check first for the capstone.
 
 import pandas as pd
 import matplotlib.pyplot as plt
