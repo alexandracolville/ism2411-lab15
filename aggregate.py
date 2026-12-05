@@ -74,17 +74,13 @@ plt.close()
 
 print(f"Mean order size: ${mean_val:,.2f}")
 print(f"Median order size: ${median_val:,.2f}")
-# Summary note: Check if mean > median when you run this. If mean is noticeably higher, 
-# the data is right-skewed, meaning a few large orders are pulling the average up and 
-# the median is a better measure of a typical order.
+# The data is right skewed, with a mean of $409.32 and a median of $144.99, indicating that a few large orders are pulling the average up.
 
 
 #  Q4: Custom business question 
 # Business question: Which product category generates the highest total revenue?
 # Justification: A horizontal bar chart makes category names easy to read without overlapping.
 
-# Replace "category" below with an actual category column from your clean_sales.csv
-# (run print(df.columns) if you aren't sure what the column names are)
 cat_sales = (
     df.groupby("product_category")["revenue"]
     .sum()
@@ -132,6 +128,5 @@ summary["avg_order_value"] = summary["total_revenue"] / summary["order_count"]
 print("\nRegion Summary:")
 print(summary)
 
-# Check the printed table above to fill these in:
-# Region with the most orders: [Fill in from output]
-# Region with the highest average order value: [Fill in from output]
+# Region with the most orders: South
+# Region with the highest average order value: North
